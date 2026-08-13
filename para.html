@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Gift</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+    font-family: Georgia, serif;
+}
+
+.card {
+    width: 90%;
+    max-width: 700px;
+    height: 500px;
+    background: #e9a1ad;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding-top: 100px;
+}
+
+/* Flags */
+.flags {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    font-size: 30px;
+    letter-spacing: 8px;
+}
+
+/* Panda */
+.panda {
+    font-size: 120px;
+    margin-top: 40px;
+}
+
+/* Heading */
+h2 {
+    color: #6d3042;
+    font-size: 30px;
+    font-style: italic;
+    margin-top: -10px;
+}
+
+p {
+    color: #713647;
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* Hearts */
+.hearts,
+.heart2 {
+    position: absolute;
+    color: white;
+    font-size: 45px;
+}
+
+.hearts {
+    left: 45px;
+    bottom: 90px;
+}
+
+.heart2 {
+    left: 70px;
+    bottom: 140px;
+}
+
+/* Star */
+.star {
+    position: absolute;
+    right: 100px;
+    bottom: 120px;
+    color: #f6d85c;
+    font-size: 65px;
+}
+
+/* Button */
+button {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    background: #a52f4d;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7d2139;
+}
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <!-- Decoration -->
+        <div class="hearts">♡</div>
+        <div class="heart2">♡</div>
+
+        <div class="flags">
+            🚩 🏳️ 🚩 🏳️ 🚩 🏳️ 🚩 🏳️ 🚩
+        </div>
+
+        <!-- Panda -->
+        <div class="panda">🐼</div>
+
+        <!-- Text -->
+        <h2>You are so special</h2>
+        <p>my cute little panda</p>
+
+        <div class="star">✦</div>
+
+        <!-- Next Button -->
+        <button onclick="nextPage()">Next</button>
+
+    </div>
+
+    <script>
+        function nextPage() {
+            alert("Happy Birthday! 🎂💗");
+        }
+    </script>
+
+</body>
+</html>
